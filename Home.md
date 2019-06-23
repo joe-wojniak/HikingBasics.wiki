@@ -1,4 +1,3 @@
-# Title
 # Hiking Basics: Go There and Back Again
 
 ## Description 
